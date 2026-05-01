@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Manola's Restuarant | Drinks</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body class="body-recipe">
+        
+        <div class="header">
+            <a href="drinks.html">
+                <h1>Manola's Restuarant</h1>
+            </a>
+        </div>
+        
+        <div id="body-recipe">
+
+            <div class="recipe-details">
+                <img src="images/cocktail-creamy-vanilla.jpeg" style="width:500px;height:600px;">
+                <h1>Cocktail creamy vanilla</h1>
+
+                <div class="recipe-details-info">
+                    <p><b>Price:</b> R79,99</p>
+                    <p style="float: right;"><b>Serving:</b> 1</p>
+                    
+                </div>
+                <div class="recipe-details-here are some drinks you can add to your meal">
+                    <h2><b>Some extras you can add to your drinks:</b></h2>
+                    
+                    <input id="check-01" type="checkbox">
+                    <label for="check-01">extra whip cream</label>
+                    <br>
+                    <input id="check-02" type="checkbox">
+                    <label for="check-02">extra suger</label>
+                    <br>
+                    <input id="check-03" type="checkbox">
+                    <label for="check-03">500ml cup</label>
+                    <br>
+                    <input id="check-04" type="checkbox">
+                    <label for="check-04">700ml cup</label>
+                </div>
+            </div>
+            <form action="/submit-order" method="post">
+  
+  <h3>Place Your Order</h3>
+
+  <!-- Notes -->
+  <div class="notes-section">
+    <label for="notes">Additional Notes:</label><br>
+    <textarea id="notes" name="notes" rows="4" cols="50"
+      placeholder="Enter any special requests here..."></textarea>
+  </div>
+
+  <br>
+
+  <!-- Order Button -->
+  <button type="submit">Order Now</button>
+
+</form>
+
+        </div>
+    </body>
+</html>
